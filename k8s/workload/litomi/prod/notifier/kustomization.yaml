@@ -13,4 +13,4 @@ configMapGenerator:
       - APP_ORIGIN=https://litomi.cc
 images:
   - name: ghcr.io/litomi2026/litomi-notifier
-    digest: sha256:9bd1336bb6a1c974ad5273d948d35b0bd8779a177f7c4f0fc17866e8dfa406b9
+    digest: sha256:9b68cd166113bd15e65b4bdc25290dcbffad35388571f4e9c55a2b42adf0f4d7

@@ -14,5 +14,5 @@ configMapGenerator:
       - APP_ORIGIN=https://litomi.cc
       - APP_POSTGRES_POOL_MAX=1
 images:
-  - digest: sha256:bd9a9ee363da525a1611861d64b2846b6e08bcbc7884365bec3b46712f934fa3
+  - digest: sha256:45b96cc507c3ac253554e483b7c4c996ddead7dc07e3589f0bf2ad04492184f6
     name: ghcr.io/litomi2026/litomi-chat-push
