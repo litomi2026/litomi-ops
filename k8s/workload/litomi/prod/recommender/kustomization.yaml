@@ -7,4 +7,4 @@ resources:
   - resource-quota.yaml
 images:
   - name: ghcr.io/litomi2026/litomi-recommender
-    digest: sha256:8bce6a072428e10b7775363ef9ddd3fb1e961f7c7ebcaa756a3691cc3f65eb4f
+    digest: sha256:12fd7d48224b7a211eb2a7bfbadb5b5593355864142b5e3ad93c986d4df73119

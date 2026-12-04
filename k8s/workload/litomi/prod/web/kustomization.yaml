@@ -19,5 +19,5 @@ configMapGenerator:
       - OTEL_TRACES_SAMPLER=parentbased_traceidratio
       - OTEL_TRACES_SAMPLER_ARG=0.5
 images:
-  - digest: sha256:481f477159064ab87f063d381a3a1cca4fcd265307a4d79cede5704489be063b
+  - digest: sha256:aba62c14ee6954a65b30c6b6a489eebb21d3eb0691936f10ceab6839aa50c133
     name: ghcr.io/litomi2026/litomi-web

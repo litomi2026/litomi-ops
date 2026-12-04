@@ -14,5 +14,5 @@ configMapGenerator:
       - APP_ENV=prod
       - APP_ORIGIN=https://litomi.cc
 images:
-  - digest: sha256:7ffddb0916913af3d040f5cb373b13ad83ca89e070efebc7df6ac34f70ea2095
+  - digest: sha256:8dc14fbc09e7c78b1b40a835724851c7129c51be5959697cb7e01b17066dcd06
     name: ghcr.io/litomi2026/litomi-chat
